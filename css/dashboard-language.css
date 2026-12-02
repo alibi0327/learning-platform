@@ -8,11 +8,11 @@
 
 .language-dashboard-card{
   min-width:0 !important;
-  background:#fff !important;
-  border:1px solid #e2e8f0 !important;
+  background:#262626 !important;
+  border:1px solid #344151 !important;
   border-radius:20px !important;
   padding:22px !important;
-  box-shadow:0 8px 26px rgba(15,23,42,.05) !important;
+  box-shadow:none!important;
 }
 
 .language-dashboard-top{
@@ -24,7 +24,7 @@
 .language-dashboard-top h3{
   margin:3px 0 0 !important;
   font-size:1.45rem !important;
-  color:#0f172a !important;
+  color:#95a5cb !important;
 }
 
 .language-flag.large{
@@ -34,8 +34,8 @@
   place-items:center !important;
   flex:0 0 62px !important;
   border-radius:18px !important;
-  background:#f8fafc !important;
-  border:1px solid #e2e8f0 !important;
+  background:#1d262f !important;
+  border:1px solid #344151 !important;
   font-size:2rem !important;
 }
 
@@ -53,8 +53,8 @@
   min-width:44px !important;
   padding:7px 10px !important;
   border-radius:999px !important;
-  background:#eff6ff !important;
-  color:#1d4ed8 !important;
+  background:#252f3c !important;
+  color:#95a3cb !important;
   font-size:.85rem !important;
   font-weight:800 !important;
 }
