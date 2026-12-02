@@ -29,6 +29,9 @@
 
   if (courseError || accessError || progressError || quizError) {
     document.getElementById('nextLessonCard').innerHTML = '<div class="message error">Не удалось загрузить данные. Обновите страницу.</div>';
+    document.getElementById('dailyGoalText').textContent = 'Не удалось загрузить активность. Обновите страницу.';
+    document.getElementById('learningPath').textContent = 'Карта временно недоступна.';
+    document.getElementById('learningPath').classList.add('lp-path-empty');
     return;
   }
 
@@ -61,6 +64,8 @@
   const certCount = accessibleCodes.filter(code=>completed.has(`${LEVELS[code].prefix}-final`)).length;
   document.getElementById('certValue').textContent = certCount;
 
+  document.getElementById('xpValue').textContent = (totalDone * 50 + certCount * 200).toLocaleString('ru-RU');
+
   function localDateKey(value) {
     const d = new Date(value);
     return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
@@ -77,6 +82,18 @@
     cursor.setDate(cursor.getDate()-1);
   }
   document.getElementById('streakValue').textContent = `${streak} ${streak===1?'день':(streak>=2&&streak<=4?'дня':'дней')}`;
+
+  // XP is a derived display value, not a stored balance. Daily goal uses unique completed lessons.
+  const regularKeys = new Set(accessibleCodes.flatMap(code => {
+    const cfg = LEVELS[code];
+    return Array.from({length: cfg.total}, (_, i) => `${cfg.prefix}-${String(i + 1).padStart(2,'0')}`);
+  }));
+  const today = localDateKey(new Date());
+  const todayDone = new Set((progress || []).filter(row => row.completed_at &&
+    regularKeys.has(row.lesson_key) && localDateKey(row.completed_at) === today).map(row => row.lesson_key)).size;
+  document.getElementById('dailyGoalValue').textContent = todayDone ? '1 / 1' : '0 / 1';
+  document.getElementById('dailyGoalBar').style.width = todayDone ? '100%' : '0%';
+  document.getElementById('dailyGoalText').textContent = todayDone ? '🎉 Миссия выполнена!' : accessibleCodes.length ? 'Откройте урок и успешно завершите тест.' : 'Миссия станет доступна после открытия курса.';
 
   function nextForLevel(code) {
     const cfg=LEVELS[code];
@@ -125,6 +142,36 @@
     continueBtn.href='courses.html';
     continueBtn.textContent='Посмотреть курсы';
     nextBox.innerHTML='<div class="message">Доступ к курсам пока не выдан. Обратитесь к администратору.</div>';
+  }
+
+  const path = document.getElementById('learningPath');
+  const missionLink = document.getElementById('dailyGoalLink');
+  missionLink.href = continueBtn.href;
+  if (todayDone) missionLink.textContent = 'Продолжить путь →';
+  if (next) {
+    const cfg = next.cfg;
+    const focus = next.final ? cfg.total + 1 : next.index;
+    const start = Math.max(1, Math.min(focus - 2, cfg.total - 3));
+    const end = Math.min(cfg.total + 1, start + 4);
+    const steps = [];
+    for (let i = start; i <= end; i++) {
+      const final = i === cfg.total + 1;
+      const key = final ? `${cfg.prefix}-final` : `${cfg.prefix}-${String(i).padStart(2,'0')}`;
+      const done = completed.has(key);
+      const active = i === focus;
+      const state = done ? 'done' : active ? 'current' : 'locked';
+      const icon = done ? '✓' : active ? '★' : '🔒';
+      const title = final ? 'Экзамен' : `Урок ${i}`;
+      const caption = done ? 'Пройдено' : active ? 'Следующий' : 'Закрыто';
+      const href = final ? cfg.final : `${cfg.lesson}?lesson=${key}`;
+      const inside = `<span class="lp-step-dot" aria-hidden="true">${icon}</span><strong>${title}</strong><small>${caption}</small>`;
+      // Keep access rules intact: only the current step has a direct link here.
+      steps.push(active ? `<a href="${href}" class="lp-step ${state}" aria-current="step">${inside}</a>` : `<div class="lp-step ${state}">${inside}</div>`);
+    }
+    path.innerHTML = steps.join('');
+  } else {
+    path.textContent = accessibleCodes.length ? '🏆 Все доступные этапы завершены!' : 'Карта появится, когда вам откроют курс.';
+    path.classList.add('lp-path-empty');
   }
 
   function langCard(lang, flag, title, subtitle){
