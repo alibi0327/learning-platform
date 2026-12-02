@@ -165,6 +165,16 @@
            <div class="practice-answer message" style="display:none"></div>
          </div>`).join('')}</div>` : '';
 
+  const sk = lesson.skills;
+  const esc = x => String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const audio = t => `<button class="btn ghost" type="button" data-speak="${esc(encodeURIComponent(t))}">Прослушать</button>`;
+  const task = (q,a) => `<div class="question"><p>${esc(q)}</p><label>Ваш ответ <input type="text" autocomplete="off"></label><details><summary>Проверить себя</summary><p>${esc(a)}</p></details></div>`;
+  const skills = sk ? `<section class="a1-skills"><h2>Практика общения · 30 минут</h2><p><strong>Цель:</strong> ${esc(sk.goal)}</p>
+    <h3>1. Диалог</h3><p>Прослушайте, повторите каждую реплику и сыграйте обе роли.</p>${sk.dialog.split(' / ').map((t,i)=>`<div class="question"><strong>${i%2?'B':'A'}:</strong> ${esc(t)} ${audio(t)}</div>`).join('')}
+    <h3>2. Чтение</h3><p>${esc(sk.reading)}</p>${task(sk.readingQuestion,sk.readingAnswer)}
+    <h3>3. Аудирование</h3><p>Прослушайте дважды, не открывая текст.</p>${audio(sk.listening)}${task(sk.listeningQuestion,sk.listeningAnswer)}<details><summary>Текст аудио</summary><p>${esc(sk.listening)}</p></details>
+    <h3>4. Письмо</h3><p>${esc(sk.writing)}</p><label>Ваш текст<textarea rows="5" placeholder="Write in English..."></textarea></label><details><summary>Пример ответа</summary><p>${esc(sk.model)}</p></details>
+    <h3>5. Устная практика</h3><p>Ответьте вслух на вопросы чтения и аудирования. Затем выполните задание письма устно без подсказки. Повторите диалог с партнером, заменив имена и детали.</p><p class="muted">Самопроверка: понятны ли ваши ответы? Использована ли грамматика урока? Можете ли вы ответить без текста?</p><p class="muted">Ответы практики не сохраняются и не оцениваются автоматически. Для обратной связи покажите их преподавателю.</p></section>` : '';
   document.getElementById('lessonBody').innerHTML = `
     <div class="eyebrow">A1 BEGINNER · УРОК ${idx+1} ИЗ ${A1_DATA.lessons.length}</div>
     <h1>${lesson.title}</h1>
@@ -215,6 +225,7 @@
       <tbody>${vocab}</tbody>
     </table></div>
     ${practice}
+    ${skills}
   `;
 
   document.querySelectorAll('.practice-answer-btn').forEach(btn => {

@@ -90,7 +90,7 @@
         <div>
           <div class="eyebrow">ФИНАЛЬНАЯ ПРОВЕРКА</div>
           <h3>${c.code.replace('KZ-','')} Final Exam</h3>
-          <p class="muted">40 вопросов. Проходной балл — ${APP_CONFIG.PASS_SCORE}%.</p>
+          <p class="muted">50 вопросов. Проходной балл — ${APP_CONFIG.PASS_SCORE}%.</p>
         </div>
         ${allDone || profile.role === 'admin'
           ? `<a class="btn primary" href="${finalPage}">${finalPassed ? 'Пересдать экзамен' : 'Начать экзамен'}</a>`

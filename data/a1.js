@@ -200,7 +200,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Представиться на первой встрече",
+        "dialog": "Hello, I’m Nina. / Hi, I’m Omar. Nice to meet you. / Nice to meet you too.",
+        "reading": "Hello! My name is Sara. I am new here. I am from Kazakhstan.",
+        "readingQuestion": "What is her name?",
+        "readingAnswer": "Sara",
+        "listening": "Hi, my name is David. Nice to meet you.",
+        "listeningQuestion": "What is his name?",
+        "listeningAnswer": "David",
+        "writing": "Представьтесь коллеге: имя и приветствие.",
+        "model": "Hello, I’m Ali. Nice to meet you."
+      }
     },
     {
       "key": "a1-02",
@@ -390,7 +402,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Продиктовать имя и почту",
+        "dialog": "How do you spell your name? / L-E-E. / Thank you.",
+        "reading": "Name: Kim Lee. Email: kim@example.com. Please write your name in capital letters.",
+        "readingQuestion": "What is the surname?",
+        "readingAnswer": "Lee",
+        "listening": "My surname is Bell. B-E-L-L.",
+        "listeningQuestion": "Spell the surname.",
+        "listeningAnswer": "B-E-L-L",
+        "writing": "Напишите имя и фамилию по буквам.",
+        "model": "My name is Ana. A-N-A."
+      }
     },
     {
       "key": "a1-03",
@@ -597,7 +621,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Сообщить возраст и телефон",
+        "dialog": "How old are you? / I’m thirty. / What’s your phone number? / It’s 555 0142.",
+        "reading": "Contact card: Emma, 28. Phone: 555 0130.",
+        "readingQuestion": "How old is Emma?",
+        "readingAnswer": "28",
+        "listening": "I’m twenty-five. My number is 555 0123.",
+        "listeningQuestion": "How old is the speaker?",
+        "listeningAnswer": "25",
+        "writing": "Заполните карточку с вымышленным номером и возрастом.",
+        "model": "Age: 30. Phone: 555 0142."
+      }
     },
     {
       "key": "a1-04",
@@ -782,7 +818,19 @@ window.A1_DATA = {
           ],
           "answer": 3
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать о себе и коллегах",
+        "dialog": "Are you a doctor? / No, I’m a teacher. / We are colleagues.",
+        "reading": "I am Dan. I am an engineer. My colleague is Mia. She is a designer.",
+        "readingQuestion": "What is Mia’s job?",
+        "readingAnswer": "designer",
+        "listening": "We are from Almaty. I am a driver and my friend is a cook.",
+        "listeningQuestion": "Where are they from?",
+        "listeningAnswer": "Almaty",
+        "writing": "Напишите три предложения о себе и знакомом.",
+        "model": "I am a teacher. She is a nurse. We are friends."
+      }
     },
     {
       "key": "a1-05",
@@ -972,7 +1020,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Уточнить личные сведения",
+        "dialog": "Are you new here? / Yes, I am. / Where are you from? / I’m from Astana.",
+        "reading": "Visitor form: Name: Paul. Country: Canada. Job: accountant.",
+        "readingQuestion": "Where is Paul from?",
+        "readingAnswer": "Canada",
+        "listening": "Are you from London? No, I’m from Leeds.",
+        "listeningQuestion": "Where is the speaker from?",
+        "listeningAnswer": "Leeds",
+        "writing": "Составьте три вопроса для нового коллеги.",
+        "model": "Are you new here? Where are you from? Are you a teacher?"
+      }
     },
     {
       "key": "a1-06",
@@ -1162,7 +1222,19 @@ window.A1_DATA = {
           ],
           "answer": 2
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Назвать предметы в офисе",
+        "dialog": "What is this? / It’s a pen. / And these? / They’re notebooks.",
+        "reading": "On my desk: an apple, a pen and two notebooks. I have three folders.",
+        "readingQuestion": "How many folders?",
+        "readingAnswer": "3",
+        "listening": "I need an envelope and two pens, please.",
+        "listeningQuestion": "How many pens?",
+        "listeningAnswer": "2",
+        "writing": "Опишите четыре предмета на столе с a/an или множественным числом.",
+        "model": "A laptop, an apple, two pens and three books."
+      }
     },
     {
       "key": "a1-07",
@@ -1342,7 +1414,19 @@ window.A1_DATA = {
           ],
           "answer": 2
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Выбрать нужный предмет",
+        "dialog": "Is this your bag? / No, that is my bag. / Are these your keys? / Yes, thanks.",
+        "reading": "These are my documents. That is my blue bag. Those are your keys.",
+        "readingQuestion": "What colour is the bag?",
+        "readingAnswer": "blue",
+        "listening": "This is my ticket. Those are your tickets.",
+        "listeningQuestion": "What is this?",
+        "listeningAnswer": "my ticket",
+        "writing": "Напишите четыре фразы с this, that, these, those.",
+        "model": "This is my pen. That is your bag. These are books. Those are chairs."
+      }
     },
     {
       "key": "a1-08",
@@ -1537,7 +1621,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать о семье",
+        "dialog": "Have you got children? / Yes, I’ve got a son. / Have you got a sister? / No, I haven’t.",
+        "reading": "I’ve got a brother and two sisters. My brother is a teacher. My parents live in Astana.",
+        "readingQuestion": "How many sisters?",
+        "readingAnswer": "2",
+        "listening": "I have got one daughter and one son.",
+        "listeningQuestion": "How many children?",
+        "listeningAnswer": "2",
+        "writing": "Опишите реальную или вымышленную семью.",
+        "model": "I’ve got a sister. She is a student. I haven’t got a brother."
+      }
     },
     {
       "key": "a1-09",
@@ -1733,7 +1829,19 @@ window.A1_DATA = {
           ],
           "answer": 2
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Описать привычки и работу",
+        "dialog": "I work in a bank. / Do you work on Sundays? / No, I don’t.",
+        "reading": "Leo works in a shop. He starts at nine. He doesn’t work on Sundays.",
+        "readingQuestion": "Where does Leo work?",
+        "readingAnswer": "shop",
+        "listening": "I work at home. My wife works in a hospital.",
+        "listeningQuestion": "Where does his wife work?",
+        "listeningAnswer": "hospital",
+        "writing": "Напишите три утверждения и два отрицания о привычках.",
+        "model": "I work at home. I drink tea. I read books. I don’t smoke. I don’t work on Sunday."
+      }
     },
     {
       "key": "a1-10",
@@ -1930,7 +2038,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Спросить о распорядке",
+        "dialog": "What time do you get up? / At seven. / Do you take the bus? / Yes, I do.",
+        "reading": "I get up at six. I go to work by bus. I have lunch at noon.",
+        "readingQuestion": "How does the writer go to work?",
+        "readingAnswer": "by bus",
+        "listening": "I get up at eight and start work at ten.",
+        "listeningQuestion": "When does the speaker start work?",
+        "listeningAnswer": "ten",
+        "writing": "Составьте три вопроса о рабочем дне.",
+        "model": "What time do you get up? Do you work at home? When do you have lunch?"
+      }
     },
     {
       "key": "a1-11",
@@ -2121,7 +2241,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Назначить встречу",
+        "dialog": "Is Monday OK? / No, Tuesday is better. / What date? / The fifth of May.",
+        "reading": "Appointment: Thursday, 12 June, Room 4. Bring your ID.",
+        "readingQuestion": "What day is the appointment?",
+        "readingAnswer": "Thursday",
+        "listening": "Our meeting is on Friday, the tenth of April.",
+        "listeningQuestion": "What day is the meeting?",
+        "listeningAnswer": "Friday",
+        "writing": "Напишите сообщение о встрече с днем и датой.",
+        "model": "Our meeting is on Monday, 6 July."
+      }
     },
     {
       "key": "a1-12",
@@ -2311,7 +2443,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Понять расписание",
+        "dialog": "What time is the train? / At half past eight. / Thank you.",
+        "reading": "Office hours: 9:00–17:30. Lunch: 12:30–13:00.",
+        "readingQuestion": "When does the office close?",
+        "readingAnswer": "17:30",
+        "listening": "The bus leaves at quarter past seven.",
+        "listeningQuestion": "When does the bus leave?",
+        "listeningAnswer": "7:15",
+        "writing": "Напишите расписание трех дел с временем.",
+        "model": "Work starts at nine. Lunch is at noon. I go home at six."
+      }
     },
     {
       "key": "a1-13",
@@ -2500,7 +2644,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Описать место и время",
+        "dialog": "Where is the meeting? / In room six. / When? / At two on Tuesday.",
+        "reading": "The keys are on the desk. The bag is under the chair. The meeting is at ten on Monday.",
+        "readingQuestion": "Where are the keys?",
+        "readingAnswer": "on the desk",
+        "listening": "The appointment is at three on Wednesday.",
+        "listeningQuestion": "What day is the appointment?",
+        "listeningAnswer": "Wednesday",
+        "writing": "Напишите три предложения о месте и три о времени.",
+        "model": "The pen is on the desk. The bag is under it. I am in the office. I work at nine, on Monday, in May."
+      }
     },
     {
       "key": "a1-14",
@@ -2683,7 +2839,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Описать квартиру или офис",
+        "dialog": "Is there a kitchen? / Yes, there is. / Are there two bedrooms? / No, there is one.",
+        "reading": "Flat for rent: There is a kitchen and a bathroom. There are two bedrooms. There is no garage.",
+        "readingQuestion": "How many bedrooms?",
+        "readingAnswer": "2",
+        "listening": "There are three chairs and a table in the room.",
+        "listeningQuestion": "How many chairs?",
+        "listeningAnswer": "3",
+        "writing": "Опишите помещение пятью фразами с there is/are.",
+        "model": "There is a desk. There are two chairs. There is a window. There is a door. There are no plants."
+      }
     },
     {
       "key": "a1-15",
@@ -2878,7 +3046,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Заказать еду",
+        "dialog": "Can I have some soup, please? / Sorry, we haven’t got any soup. / A sandwich, please.",
+        "reading": "Menu: Soup $4, sandwich $5, tea $2. We have some fruit but no cake.",
+        "readingQuestion": "How much is a sandwich?",
+        "readingAnswer": "$5",
+        "listening": "I would like some tea and a sandwich, please.",
+        "listeningQuestion": "What drink does the customer want?",
+        "listeningAnswer": "tea",
+        "writing": "Напишите заказ и вопрос о наличии блюда.",
+        "model": "I’d like some rice, please. Have you got any soup?"
+      }
     },
     {
       "key": "a1-16",
@@ -3063,7 +3243,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать об умениях и попросить помощь",
+        "dialog": "Can you help me? / Yes, of course. / Can you speak English? / A little.",
+        "reading": "Job ad: Can you use a computer? Can you work on Saturdays? Call us.",
+        "readingQuestion": "What device is mentioned?",
+        "readingAnswer": "computer",
+        "listening": "I can drive, but I can’t swim.",
+        "listeningQuestion": "What can the speaker do?",
+        "listeningAnswer": "drive",
+        "writing": "Напишите два умения, одно ограничение и просьбу.",
+        "model": "I can cook. I can drive. I can’t swim. Can you help me?"
+      }
     },
     {
       "key": "a1-17",
@@ -3248,7 +3440,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Описать текущие действия",
+        "dialog": "What are you doing? / I’m waiting for the bus. / Is it raining? / Yes, it is.",
+        "reading": "Anna is working. Ben is making coffee. Tom is talking on the phone.",
+        "readingQuestion": "What is Ben doing?",
+        "readingAnswer": "making coffee",
+        "listening": "I am sitting in a café. My friend is reading.",
+        "listeningQuestion": "What is the friend doing?",
+        "listeningAnswer": "reading",
+        "writing": "Опишите четыре действия людей сейчас.",
+        "model": "I’m reading. She is working. He is eating. They are talking."
+      }
     },
     {
       "key": "a1-18",
@@ -3420,7 +3624,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Различать привычку и действие сейчас",
+        "dialog": "Do you usually work here? / Yes, but today I’m working at home.",
+        "reading": "Mia usually takes the bus. Today she is walking to work. Her bus is late.",
+        "readingQuestion": "How is Mia going to work today?",
+        "readingAnswer": "walking",
+        "listening": "I usually drink coffee, but now I’m drinking tea.",
+        "listeningQuestion": "What is the speaker drinking now?",
+        "listeningAnswer": "tea",
+        "writing": "Сравните две привычки с действиями сегодня.",
+        "model": "I usually walk, but today I’m taking the bus. I usually cook, but now I’m eating out."
+      }
     },
     {
       "key": "a1-19",
@@ -3611,7 +3827,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Купить одежду",
+        "dialog": "How much is this jacket? / It’s forty dollars. / Can I try it on? / Of course.",
+        "reading": "Sale: blue shirt $20, black jacket $40, shoes $35. Sizes S, M, L.",
+        "readingQuestion": "How much are the shoes?",
+        "readingAnswer": "$35",
+        "listening": "I need a black shirt in size M.",
+        "listeningQuestion": "What size does the customer need?",
+        "listeningAnswer": "M",
+        "writing": "Напишите диалог покупки одежды из четырех реплик.",
+        "model": "Can I try this on? Yes. How much is it? It’s twenty dollars."
+      }
     },
     {
       "key": "a1-20",
@@ -3814,7 +4042,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Повторить бытовое общение",
+        "dialog": "Hello, I’m Sam. / Nice to meet you. Do you work here? / Yes, I do. / Can you help me? / Sure.",
+        "reading": "Visitor: Lina. Meeting: Monday at 9. Room 3. Bring a pen and your ID.",
+        "readingQuestion": "What room is the meeting in?",
+        "readingAnswer": "3",
+        "listening": "The meeting is at nine. There are four people in the room.",
+        "listeningQuestion": "How many people?",
+        "listeningAnswer": "4",
+        "writing": "Напишите короткое сообщение коллеге о встрече и нужных вещах.",
+        "model": "Hi, Sam. Our meeting is at nine. Bring a pen, please."
+      }
     },
     {
       "key": "a1-21",
@@ -4014,7 +4254,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Уточнить принадлежность вещей",
+        "dialog": "Whose phone is this? / It’s mine. / Is that your bag? / No, it’s hers.",
+        "reading": "Lost property: a black bag, a red phone and two keys. The red phone is Anna’s.",
+        "readingQuestion": "Whose phone is it?",
+        "readingAnswer": "Anna’s",
+        "listening": "This umbrella is mine. The blue bag is Tom’s.",
+        "listeningQuestion": "Whose bag is it?",
+        "listeningAnswer": "Tom’s",
+        "writing": "Опишите владельцев пяти вещей.",
+        "model": "This is my pen. That bag is hers. The keys are his. The book is mine. The phone is Tom’s."
+      }
     },
     {
       "key": "a1-22",
@@ -4215,7 +4467,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Спросить дорогу",
+        "dialog": "Excuse me, where is the station? / Go straight and turn left. / Is it far? / No.",
+        "reading": "The bank is next to the supermarket. The station is opposite the hotel.",
+        "readingQuestion": "What is next to the supermarket?",
+        "readingAnswer": "bank",
+        "listening": "Go straight. Turn right at the café. The pharmacy is on your left.",
+        "listeningQuestion": "Where do you turn right?",
+        "listeningAnswer": "at the café",
+        "writing": "Дайте простые указания от офиса до остановки.",
+        "model": "Go straight. Turn left. The bus stop is next to the bank."
+      }
     },
     {
       "key": "a1-23",
@@ -4416,7 +4680,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Обсудить погоду",
+        "dialog": "What’s the weather like? / It’s cold and windy. / Is it snowing? / No.",
+        "reading": "Today: cold, 3°C, cloudy. Tomorrow: sunny, 12°C.",
+        "readingQuestion": "What is the temperature today?",
+        "readingAnswer": "3°C",
+        "listening": "It’s warm and sunny today. It isn’t raining.",
+        "listeningQuestion": "Is it raining?",
+        "listeningAnswer": "no",
+        "writing": "Напишите прогноз на два дня.",
+        "model": "Today it is cold and cloudy. Tomorrow it is warm and sunny."
+      }
     },
     {
       "key": "a1-24",
@@ -4607,7 +4883,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать об интересах",
+        "dialog": "What do you like doing? / I like reading. / Do you like running? / No, I don’t.",
+        "reading": "I like cooking and music. My friend likes swimming. We don’t like football.",
+        "readingQuestion": "What does the friend like?",
+        "readingAnswer": "swimming",
+        "listening": "I love walking, but I don’t like dancing.",
+        "listeningQuestion": "What doesn’t the speaker like?",
+        "listeningAnswer": "dancing",
+        "writing": "Напишите четыре предложения о своих интересах.",
+        "model": "I like reading. I love music. I don’t like football. My friend likes cooking."
+      }
     },
     {
       "key": "a1-25",
@@ -4781,7 +5069,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать, где были вчера",
+        "dialog": "Where were you yesterday? / I was at home. / Were you ill? / No, I wasn’t.",
+        "reading": "Yesterday, Sara was at work. Her children were at home. The weather was cold.",
+        "readingQuestion": "Where was Sara?",
+        "readingAnswer": "at work",
+        "listening": "We were in Astana last week. It was very cold.",
+        "listeningQuestion": "Where were they?",
+        "listeningAnswer": "Astana",
+        "writing": "Напишите четыре фразы о вчерашнем дне с was/were.",
+        "model": "I was at home. My friends were at work. It was sunny. We were happy."
+      }
     },
     {
       "key": "a1-26",
@@ -4962,7 +5262,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Рассказать о прошлых действиях",
+        "dialog": "What did you do yesterday? / I worked and cooked dinner. / Did you watch TV? / Yes.",
+        "reading": "On Saturday, I cleaned my flat, called my mother and visited a friend.",
+        "readingQuestion": "Who did the writer call?",
+        "readingAnswer": "mother",
+        "listening": "Yesterday I walked to work and finished at five.",
+        "listeningQuestion": "When did the speaker finish?",
+        "listeningAnswer": "five",
+        "writing": "Напишите пять действий вчера с правильными глаголами.",
+        "model": "I worked, cooked, cleaned, called a friend and watched TV."
+      }
     },
     {
       "key": "a1-27",
@@ -5167,7 +5479,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Использовать частые неправильные глаголы",
+        "dialog": "Where did you go? / I went to the market. / What did you buy? / Some fruit.",
+        "reading": "Last Sunday, I went to town. I bought a book and had lunch with a friend.",
+        "readingQuestion": "What did the writer buy?",
+        "readingAnswer": "a book",
+        "listening": "I saw my sister and took a bus home.",
+        "listeningQuestion": "Who did the speaker see?",
+        "listeningAnswer": "sister",
+        "writing": "Напишите четыре фразы с went, had, bought, saw.",
+        "model": "I went to town. I had lunch. I bought bread. I saw a friend."
+      }
     },
     {
       "key": "a1-28",
@@ -5351,7 +5675,19 @@ window.A1_DATA = {
           ],
           "answer": 1
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Задать вопросы о прошлом",
+        "dialog": "Did you enjoy the trip? / Yes, I did. / Did you fly? / No, we didn’t. We took a train.",
+        "reading": "We visited Astana. We didn’t go to a museum. We ate at a café and came home on Sunday.",
+        "readingQuestion": "Did they visit a museum?",
+        "readingAnswer": "no",
+        "listening": "I didn’t work yesterday. I visited my parents.",
+        "listeningQuestion": "Did the speaker work yesterday?",
+        "listeningAnswer": "no",
+        "writing": "Напишите три вопроса и два отрицания о прошлом.",
+        "model": "Did you work? Did you travel? Did you cook? I didn’t work. I didn’t travel."
+      }
     },
     {
       "key": "a1-29",
@@ -5530,7 +5866,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Обсудить планы",
+        "dialog": "What are you going to do on Saturday? / I’m going to visit my sister. / Are you going to drive? / Yes.",
+        "reading": "Next week, I’m going to study English on Monday and Wednesday. On Friday, I’m going to meet a friend.",
+        "readingQuestion": "When is the writer going to meet a friend?",
+        "readingAnswer": "Friday",
+        "listening": "I’m going to buy a ticket tomorrow. I’m going to travel on Sunday.",
+        "listeningQuestion": "When is the speaker going to travel?",
+        "listeningAnswer": "Sunday",
+        "writing": "Напишите четыре плана на следующую неделю.",
+        "model": "I’m going to work. I’m going to study. I’m going to shop. I’m going to visit a friend."
+      }
     },
     {
       "key": "a1-30",
@@ -5719,7 +6067,19 @@ window.A1_DATA = {
           ],
           "answer": 0
         }
-      ]
+      ],
+      "skills": {
+        "goal": "Общаться в типичных ситуациях",
+        "dialog": "Hello, I have a reservation. / What’s your name? / Sara Lee. / Here is your key. / Thank you.",
+        "reading": "Hotel booking: Sara Lee, two nights, room 12. Breakfast: 7–10. Check-out: 11.",
+        "readingQuestion": "When is check-out?",
+        "readingAnswer": "11",
+        "listening": "Your train leaves at ten from platform three. Please have your ticket ready.",
+        "listeningQuestion": "What platform?",
+        "listeningAnswer": "3",
+        "writing": "Напишите короткое письмо о поездке: кто, где, когда, что сделали и планы.",
+        "model": "Hi, I’m in Astana. I arrived yesterday. I visited a friend. Tomorrow I’m going to take the train home."
+      }
     }
   ],
   "finalExam": [
@@ -6118,6 +6478,116 @@ window.A1_DATA = {
         "Нет"
       ],
       "answer": 0
+    },
+    {
+      "q": "What room is the meeting in?",
+      "options": [
+        "Room 3",
+        "Room 8",
+        "Room 10"
+      ],
+      "answer": 1,
+      "kind": "reading",
+      "stimulus": "Visitor pass: Alex Brown. Room 8. Meeting: Tuesday, 10:30."
+    },
+    {
+      "q": "How much is a sandwich?",
+      "options": [
+        "$6",
+        "$3",
+        "$2"
+      ],
+      "answer": 0,
+      "kind": "reading",
+      "stimulus": "Café menu: tea $2, coffee $3, sandwich $6. Open 8–16."
+    },
+    {
+      "q": "Where is Ben?",
+      "options": [
+        "At home",
+        "At the café",
+        "At the station"
+      ],
+      "answer": 2,
+      "kind": "reading",
+      "stimulus": "Hi Lena, I’m at the station. My train leaves at 6. See you tomorrow. — Ben"
+    },
+    {
+      "q": "How many bedrooms?",
+      "options": [
+        "One",
+        "Two",
+        "Three"
+      ],
+      "answer": 1,
+      "kind": "reading",
+      "stimulus": "Flat: two bedrooms, one bathroom, no garage. Near the park."
+    },
+    {
+      "q": "What did the writer buy?",
+      "options": [
+        "Milk and bread",
+        "Tea and rice",
+        "A book"
+      ],
+      "answer": 0,
+      "kind": "reading",
+      "stimulus": "Yesterday I went to the shop. I bought milk and bread. Today I am working at home."
+    },
+    {
+      "q": "What day is the appointment?",
+      "options": [
+        "Monday",
+        "Friday",
+        "Wednesday"
+      ],
+      "answer": 2,
+      "kind": "listening",
+      "stimulus": "Good morning. Your appointment is on Wednesday at eleven."
+    },
+    {
+      "q": "Where does Jane work?",
+      "options": [
+        "In a hotel",
+        "In a bank",
+        "In a shop"
+      ],
+      "answer": 0,
+      "kind": "listening",
+      "stimulus": "My name is Jane. I work in a hotel. I start at seven."
+    },
+    {
+      "q": "How much is the black jacket?",
+      "options": [
+        "$30",
+        "$50",
+        "$15"
+      ],
+      "answer": 1,
+      "kind": "listening",
+      "stimulus": "The blue jacket is thirty dollars. The black jacket is fifty dollars."
+    },
+    {
+      "q": "Where do you turn left?",
+      "options": [
+        "At the café",
+        "At the station",
+        "At the bank"
+      ],
+      "answer": 2,
+      "kind": "listening",
+      "stimulus": "Go straight and turn left at the bank. The station is next to the café."
+    },
+    {
+      "q": "Who is the speaker going to call?",
+      "options": [
+        "Sister",
+        "Brother",
+        "Mother"
+      ],
+      "answer": 0,
+      "kind": "listening",
+      "stimulus": "I visited my brother yesterday. Tomorrow I am going to call my sister."
     }
   ]
 };

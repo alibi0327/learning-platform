@@ -38,6 +38,7 @@
     <form id="finalExamForm">
       ${exam.map((q, qi) => `
         <div class="question final-question">
+          ${q.kind === 'reading' ? `<p class="exam-stimulus">${q.stimulus}</p>` : q.kind === 'listening' ? `<button type="button" class="btn ghost exam-audio" data-index="${qi}">Прослушать</button>` : ''}
           <strong>${qi + 1}. ${q.q}</strong>
           ${q.options.map((o, oi) => `
             <label><input required type="radio" name="q${qi}" value="${oi}"> ${o}</label>
@@ -52,6 +53,14 @@
     </form>
   `;
 
+  examArea.querySelectorAll('.exam-audio').forEach(btn => btn.addEventListener('click', () => {
+    if (!('speechSynthesis' in window)) { alert('Озвучивание недоступно. Используйте другой браузер.'); return; }
+    const voice = speechSynthesis.getVoices().find(v => /^en[-_]/i.test(v.lang));
+    if (!voice) { alert('Английский голос не найден. Установите его в системе или смените браузер.'); return; }
+    speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(exam[Number(btn.dataset.index)].stimulus);
+    u.voice = voice; u.lang = voice.lang; u.rate = 0.8; speechSynthesis.speak(u);
+  }));
   document.getElementById('finalExamForm').addEventListener('submit', async (e) => {
     e.preventDefault();
 
