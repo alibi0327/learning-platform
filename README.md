@@ -30,3 +30,9 @@
 
 ### Проверка
 `python3 tools/check.py` — ссылки HTML, уникальность ID, структура учебных данных, отсутствие экзаменационных ключей в data/. `node --check` выполняется для всех JS. Браузерная проверка в среде подготовки заблокирована политикой Chromium; SQL на живой базе не запускался. Проверка не заменяет staging.
+
+## Language Path 2.1
+
+English B1/B2/C1 now contain 30 lessons each (60 new lessons in total) and 50-question final exams. All ten English/Kazakh levels contain 30 lessons. Existing lesson keys and users are retained. The new private migration `04_courses_21.sql` is required; apply it after the previous server upgrade, on a test database first. No student receives new course access automatically. Prior certificates remain historical records; new completion of expanded courses requires the additional lessons. Internal course completion is not official CEFR certification.
+
+2.1 also adds responsive statistics cards, language filter tabs, collapsible animated course lists, reduced-motion support and progressive page transitions. 
